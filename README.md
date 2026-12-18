@@ -1,10 +1,12 @@
 # Offline Abstract World Model for Autonomous Racing from LiDAR
 
-[Paper (coming soon)](#)
+**Aimen Boukhari**
 
-This repository adapts Online Planning with Offline Skill Models (OPOSM) to F1TENTH racing. The method learns from offline driving data and plans over latent driving skills using LiDAR observations, without explicit state estimates or further online training.
+[Paper](https://arxiv.org/pdf/2612.27239)
 
-On unseen tracks, the approach achieved an **82% lap-completion rate**, compared with 67% for offline IQL and 42% for PPO-LSTM.
+This repository adapts *Online Planning with Offline Skill Models* (OPOSM) to F1TENTH racing. The method learns from offline driving data and plans over latent driving skills directly from LiDAR observations, requiring neither explicit state estimation nor further online training.
+
+On unseen tracks, the approach achieves an **82% lap-completion rate**, compared with 67% for offline IQL and 42% for PPO-LSTM.
 
 ## Method
 
