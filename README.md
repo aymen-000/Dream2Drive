@@ -73,9 +73,15 @@ python scripts/plan_lap.py --config configs/default.yaml \
 Run the method without cloning or using this repository's scripts with the [OPOSM method notebook](notebook/notebook.ipynb). For comparison baselines, see the [PPO, PPO-LSTM, and IQL notebook](notebook/rl_baselines.ipynb). Both notebooks include the code and setup needed for their respective workflows.
 
 ## Citation
-
+If you use this work in your research, please cite it as follows:
 ```text
-Paper coming soon.
+@article{boukhari2026offline,
+  title={Offline Abstract World Model for Autonomous Racing from LiDAR},
+  author={Boukhari, Aimen},
+  journal={arXiv preprint arXiv:2612.27239},
+  year={2026},
+  url={https://arxiv.org/abs/2612.27239}
+}
 ```
 
 ## Acknowledgements
